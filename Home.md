@@ -1,3 +1,3 @@
 - [Use Case](https://github.com/ConcertCalendar/.github/wiki/Use-Case)
-- ERD
+- [ERD](https://github.com/ConcertCalendar/.github/wiki/ERD)
 - Technical Issue
